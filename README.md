@@ -29,8 +29,8 @@ During this course, I work with:
 
 Each folder represents an assignment developed during the course:
 
-- `assignment-01` → First exercises
-- `assignment-02` → In progress
+- `assignment-01` → Python Fundamentals for Data Processing
+- `assignment-02` → Intermediate Data Processing with Python
 - `assignment-03` → In progress
 - `assignment-04` → In progress
 

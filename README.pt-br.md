@@ -29,8 +29,8 @@ Durante a disciplina, estou trabalhando com:
 
 Cada pasta representa um trabalho da disciplina:
 
-- `assignment-01` → Primeiros exercícios
-- `assignment-02` → Em desenvolvimento
+- `assignment-01` → Fundamentos de Python para Processamento de Dados
+- `assignment-02` → Processamento de Dados Intermediário com Python
 - `assignment-03` → Em desenvolvimento
 - `assignment-04` → Em desenvolvimento
 
