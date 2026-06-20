@@ -32,7 +32,7 @@ Cada pasta representa um trabalho da disciplina:
 - `assignment-01` → Fundamentos de Python para Processamento de Dados
 - `assignment-02` → Processamento de Dados Intermediário com Python
 - `assignment-03` → Processamento de Conjuntos, Arquivos e JSON com Python
-- `assignment-04` → Em desenvolvimento
+- `assignment-04` → Estruturas de Dados, Tratamento de Erros e Serviços Web com Python
 
 ## 🚀 Progresso
 

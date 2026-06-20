@@ -32,7 +32,7 @@ Each folder represents an assignment developed during the course:
 - `assignment-01` → Python Fundamentals for Data Processing
 - `assignment-02` → Intermediate Data Processing with Python
 - `assignment-03` → Sets, Files, and JSON Processing with Python
-- `assignment-04` → In progress
+- `assignment-04` → Data Structures, Error Handling, and Web Services with Python
 
 ## 🚀 Progress
 
