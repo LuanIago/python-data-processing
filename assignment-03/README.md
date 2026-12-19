@@ -2,113 +2,93 @@
 
 ## 📌 Overview
 
-This assignment focuses on working with Python data structures, file manipulation, and JSON processing through practical scenarios that simulate real-world applications.
-
-The exercises involve reading and writing text files, handling JSON data, processing collections efficiently, performing data validation, and generating structured reports from different sources of information.
-
----
+This assignment focuses on working with Python data structures, text file manipulation, and JSON processing through practical scenarios that simulate real-world applications. Developed inside a **Jupyter Notebook** (originally authored for Deepnote), it consists of **16 self-contained exercises** covering deduplication, set operations, log analysis, data cleaning, persistent file I/O (`.txt` and `.json`), and automated reporting.
 
 ## 🎯 Objective
 
-The main goal is to strengthen the ability to manage and transform data using Python while working with persistent storage formats such as text files and JSON.
-
-The activities emphasize data organization, uniqueness validation, filtering operations, report generation, and structured information processing.
+The main goal is to strengthen the ability to manage and transform data using Python while working with persistent storage formats such as text files and JSON, emphasizing uniqueness validation, filtering operations, normalization, and structured report generation.
 
 ---
 
-## 🧠 Concepts Applied
+## 🛠️ Technologies Used
 
-Throughout this assignment, the following Python concepts were applied:
-
-- Sets (`set`)
-- Set operations (union, intersection, difference)
-- Dictionaries
-- Lists and tuples
-- File reading and writing
-- Text file processing (`.txt`)
-- JSON serialization and deserialization
-- Data normalization and cleaning
-- Counting and aggregation
-- Filtering and searching
-- String manipulation
-- Membership testing (`in`)
-- Sorting and organization of data
-- Input handling
-- Structured report generation
+- **Python 3**
+- **Jupyter Notebook**
+- **Standard Library:** `json`
 
 ---
 
-## 🧩 Topics Covered
+## 🧠 Concepts Used
 
-### 🔹 Set-Based Data Processing
+Throughout these exercises, the following concepts were applied:
 
-- Identifying unique records
-- Eliminating duplicates automatically
-- Comparing collections of data
-- Membership validation
-- Inventory and registration management
+- **Sets (`set`) & operations:** deduplication via `set()`, `.intersection()`, `.difference()`, `.union()`, and membership testing (`in`) before `.remove()`
+- **File I/O (`.txt`):** reading and writing UTF-8 text files using `with open(...)`, `.readlines()`, `.writelines()`, and structured delimiter parsing (`.split(";")`)
+- **JSON processing:** reading and writing structured JSON using `json.load()` and `json.dump(..., ensure_ascii=False, indent=2)`, navigating nested dicts/lists
+- **Data cleaning & normalization:** `.strip()`, `.lower()`, email domain extraction (`.split("@")`), and duplicate detection
+- **Collections & sorting:** dictionaries with `.get()`, lists of tuples, list comprehensions, `sorted()`, `.sort()` with `lambda` keys, and `sum()`
 
-### 🔹 File Processing
+---
 
-- Reading structured text files
-- Generating formatted reports
-- Filtering records from files
-- Processing logs and transactional data
-- Creating output files from processed information
+## 🧩 Exercises Summary
 
-### 🔹 JSON Manipulation
+### 🔹 Set-Based Data Processing & Uniqueness
+- **Ex 01 (EduConecta):** Deduplicate daily platform access logs using `set()`, sort alphabetically, and display the count and comma-separated unique users.
+- **Ex 02 (EscritaLivre):** Read interactive blog tags until `fim`, normalizing with `.strip().lower()` and displaying unique tags in alphabetical order.
+- **Ex 03 (Aprende+ — Attendance):** Manage an interactive lab attendance list supporting additions, removals (`-nome`), and exit (`sair`) without duplicates.
+- **Ex 05 (Aprende+ — Courses):** Compare Robotics and Programming enrollment lists using `.intersection()`, `.difference()`, and `.union()` to report overlapping, exclusive, and total unique students.
+- **Ex 09 (EstoquePro):** Analyze and fix a set `.remove()` bug on missing/duplicate items by checking membership (`if item in disponiveis:`) without using `try/except`.
+- **Ex 10 (LinguaData):** Filter distinct words with 5 or more characters (case-insensitive) using a list comprehension and `set()`, printing them sorted in lowercase.
 
-- Loading JSON documents
-- Accessing nested structures
-- Creating JSON files programmatically
-- Filtering JSON records
-- Generating summarized datasets
+### 🔹 Text File Processing (`.txt`)
+- **Ex 04 (JornalNet):** Read `acessos.txt` and count page views per unique URL using a dictionary with `.get()`.
+- **Ex 06 (TalentosBR):** Filter candidate emails by a user-provided domain (`.split("@")[1]`), preserving original list order.
+- **Ex 08 (Aprende+ — Grades):** Sort a list of `(nome, nota)` tuples alphabetically and export formatted report lines to `boletim.txt`.
+- **Ex 11 (VendaJá):** Read `vendas.txt` (`data;produto;valor`), filter sales strictly above a user-defined threshold, and write results to `vendas_altas.txt`.
+- **Ex 13 (ContatosBR):** Read `cadastros.txt`, normalize emails (`.strip().lower()`), count unique entries, and identify duplicated records.
 
-### 🔹 Data Cleaning and Validation
+### 🔹 JSON Manipulation & Reporting (`.json`)
+- **Ex 07 (Forno de Pedra):** Load `cardapio.json`, filter pizzas within a user-defined budget, sort by price ascending using `lambda`, and display formatted results.
+- **Ex 12 (ConectaJá):** Parse nested user profile data from `usuario.json` (address object and order list) and compute total orders and total spent with `sum()`.
+- **Ex 14 (LerJuntos):** Collect data for 3 books interactively (title, author, year, comma-separated genres) and serialize them to `biblioteca.json` with 2-space indentation.
+- **Ex 15 (CompraFácil):** Load `pedidos.json`, filter orders with status `"aberto"` and total strictly above a user threshold, and export to `pedidos_pendentes.json`.
+- **Ex 16 (FalaAí):** Parse `mensagens.txt` (`remetente;texto`), group messages per unique sender, and export a consolidated summary to `remetentes.json`.
 
-- Normalizing textual information
-- Detecting duplicated records
-- Validating entries before processing
-- Handling inconsistent data safely
-- Preventing logical processing errors
+---
 
-### 🔹 Reporting and Analytics
+## 📂 Folder Structure
 
-- Counting occurrences and frequencies
-- Generating summaries from datasets
-- Producing statistical reports
-- Organizing information for decision-making
-- Transforming raw data into structured outputs
-
-### 🔹 Real-World Simulations
-
-- Educational platforms
-- Attendance management systems
-- Website access logs
-- Human resources datasets
-- Library catalog systems
-- Customer registration databases
-- E-commerce order processing
-- Sales auditing workflows
-- Customer support systems
-- Messaging and communication platforms
+```text
+assignment-03/
+├── README.md
+├── Teste de Performance - 3.ipynb
+├── acessos.txt              # generated by setup cell (Ex 04)
+├── boletim.txt              # output file (Ex 08)
+├── cadastros.txt            # generated by setup cell (Ex 13)
+├── cardapio.json            # generated by setup cell (Ex 07)
+├── biblioteca.json          # output file (Ex 14)
+├── mensagens.txt            # generated by setup cell (Ex 16)
+├── pedidos.json             # generated by setup cell (Ex 15)
+├── pedidos_pendentes.json   # output file (Ex 15)
+├── remetentes.json          # output file (Ex 16)
+├── usuario.json             # generated by setup cell (Ex 12)
+├── vendas.txt               # generated by setup cell (Ex 11)
+└── vendas_altas.txt         # output file (Ex 11)
+```
 
 ---
 
 ## 🚀 What I Learned
 
-- How to use sets to efficiently remove duplicates and compare collections
-- How to work with text files for data storage and processing
-- How to read, create, and manipulate JSON structures
-- How to generate structured reports from raw data
-- How to validate and normalize information before processing
-- The importance of choosing the appropriate data structure for each problem
-- How file-based workflows are commonly used in real-world systems
+- How to use sets (`set`) to efficiently remove duplicates and compare collections
+- How to safely remove items from sets without exceptions using membership checks
+- How to read, filter, normalize, and write structured text files (`.txt`)
+- How to load, query nested structures, and serialize JSON files (`.json`) with proper UTF-8 formatting and indentation
+- How to build end-to-end file-based workflows that transform raw logs into structured reports
 
 ---
 
 ## 📌 Notes
 
-This assignment expands Python fundamentals by introducing persistent data handling through files and JSON.
-
-The exercises simulate practical business and information-management scenarios, reinforcing problem-solving skills and demonstrating how Python can be used to automate data processing tasks commonly found in real systems.
+This assignment expands Python fundamentals by introducing persistent data handling through text files and JSON.  
+The exercises simulate practical business and information-management workflows, reinforcing how Python automates data processing tasks commonly found in real systems.
