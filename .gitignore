@@ -1,3 +1,9 @@
+# College documentation files
+assignment-01/college_documentation/
+assignment-02/college_documentation/
+assignment-03/college_documentation/
+assignment-04/college_documentation/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
