@@ -1,0 +1,20 @@
+2025-03-01;monitor;1200.00
+2025-03-01;mouse;45.50
+2025-03-01;cabo HDMI;28.00
+2025-03-02;notebook;3800.00
+2025-03-02;cabo;15.00
+2025-03-02;suporte para monitor;220.00
+2025-03-03;teclado;180.00
+2025-03-03;adaptador USB;35.90
+2025-03-03;smartphone;2450.00
+2025-03-04;fone bluetooth;320.00
+2025-03-04;mousepad;25.00
+2025-03-04;monitor ultrawide;2890.00
+2025-03-05;webcam;480.00
+2025-03-05;cabo de força;19.90
+2025-03-05;tablet;1750.00
+2025-03-06;impressora;890.00
+2025-03-06;cartucho;120.00
+2025-03-06;papel A4;42.00
+2025-03-07;notebook gamer;5600.00
+2025-03-07;mouse gamer;310.00

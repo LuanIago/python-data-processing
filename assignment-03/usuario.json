@@ -1,0 +1,15 @@
+{
+  "nome": "Maria Silva",
+  "email": "maria@email.com",
+  "endereco": {
+    "cidade": "Recife",
+    "estado": "PE"
+  },
+  "pedidos": [
+    {"id": 101, "valor": 250.00},
+    {"id": 102, "valor": 89.90},
+    {"id": 103, "valor": 1200.00},
+    {"id": 104, "valor": 415.30},
+    {"id": 105, "valor": 67.50}
+  ]
+}

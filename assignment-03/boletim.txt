@@ -1,0 +1,3 @@
+Aluno: Ana | Nota: 8.50
+Aluno: Bruno | Nota: 6.00
+Aluno: Carla | Nota: 9.25

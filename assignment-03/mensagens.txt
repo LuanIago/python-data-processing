@@ -1,0 +1,20 @@
+ana;bom dia pessoal
+bruno;alguem viu o relatorio?
+ana;eu vou enviar agora
+carla;obrigada ana
+ana;de nada
+bruno;perfeito
+daniel;cheguei atrasado, ja comecou?
+ana;sim, mas ainda da tempo
+bruno;qual a pauta de hoje?
+carla;reuniao com o cliente as 14h
+daniel;valeu carla
+ana;alguem pode revisar o documento?
+bruno;eu posso depois do almoco
+elena;chegando agora, alguma novidade?
+carla;tudo certo, elena
+ana;elena, voce participa da reuniao?
+elena;sim, claro
+bruno;ate mais tarde entao
+daniel;ate
+ana;ate

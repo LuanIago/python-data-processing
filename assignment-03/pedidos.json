@@ -1,0 +1,16 @@
+{
+  "pedidos": [
+    {"id": 1, "cliente": "Ana", "status": "aberto", "total": 350.00},
+    {"id": 2, "cliente": "Bruno", "status": "fechado", "total": 1200.00},
+    {"id": 3, "cliente": "Carla", "status": "aberto", "total": 80.00},
+    {"id": 4, "cliente": "Diego", "status": "aberto", "total": 990.00},
+    {"id": 5, "cliente": "Eduarda", "status": "cancelado", "total": 540.00},
+    {"id": 6, "cliente": "Felipe", "status": "aberto", "total": 2100.00},
+    {"id": 7, "cliente": "Gabriela", "status": "fechado", "total": 175.00},
+    {"id": 8, "cliente": "Henrique", "status": "aberto", "total": 410.00},
+    {"id": 9, "cliente": "Isabela", "status": "aberto", "total": 65.00},
+    {"id": 10, "cliente": "João", "status": "cancelado", "total": 880.00},
+    {"id": 11, "cliente": "Karen", "status": "aberto", "total": 1530.00},
+    {"id": 12, "cliente": "Lucas", "status": "fechado", "total": 720.00}
+  ]
+}

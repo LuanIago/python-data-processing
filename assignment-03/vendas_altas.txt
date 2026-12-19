@@ -1,0 +1,4 @@
+2025-03-02;notebook;3800.00
+2025-03-03;smartphone;2450.00
+2025-03-04;monitor ultrawide;2890.00
+2025-03-07;notebook gamer;5600.00

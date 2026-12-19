@@ -1,0 +1,26 @@
+{
+  "total_remetentes": 5,
+  "total_mensagens": 20,
+  "contagem": [
+    {
+      "remetente": "ana",
+      "mensagens": 7
+    },
+    {
+      "remetente": "bruno",
+      "mensagens": 5
+    },
+    {
+      "remetente": "carla",
+      "mensagens": 3
+    },
+    {
+      "remetente": "daniel",
+      "mensagens": 3
+    },
+    {
+      "remetente": "elena",
+      "mensagens": 2
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "livros": [
+    {
+      "titulo": "Introdução a Banco de Dados SQL",
+      "autor": "Elberth Moraes",
+      "ano": 2026,
+      "generos": [
+        "tecnologia",
+        "bi"
+      ]
+    },
+    {
+      "titulo": "Java Avançado",
+      "autor": "Armênio Cardoso",
+      "ano": 2020,
+      "generos": [
+        "tecnologia"
+      ]
+    },
+    {
+      "titulo": "Python para Dados",
+      "autor": "Luiz Craizer",
+      "ano": 2025,
+      "generos": [
+        "tecnologia",
+        "bi"
+      ]
+    }
+  ]
+}
