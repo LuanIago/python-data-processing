@@ -1,0 +1,10 @@
+2026-05-20 09:01 | INFO  | ana    | login
+2026-05-20 09:05 | ERROR | bruno  | falha de pagamento
+2026-05-20 09:12 | WARN  | ana    | sessao expirando
+2026-05-20 09:15 | ERROR | carla  | timeout na consulta
+2026-05-20 09:20 | ERROR | bruno  | falha de pagamento
+2026-05-20 09:33 | INFO  | bruno  | retry
+2026-05-20 09:40 | ERROR | ana    | senha invalida
+2026-05-20 09:55 | ERROR | carla  | timeout na consulta
+2026-05-20 10:02 | WARN  | carla  | rate limit
+2026-05-20 10:15 | ERROR | bruno  | falha de pagamento

@@ -1,0 +1,6 @@
+Ana,22,backend
+Bruno,17,frontend
+Carla,30,backend
+Davi,dezesseis,mobile
+Edu,25
+Fabi,19,backend

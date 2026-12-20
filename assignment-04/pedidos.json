@@ -1,0 +1,1 @@
+[{"cliente": "Ana", "itens": [{"produto": "Fone", "qtd": 2, "preco": 80.0}, {"produto": "Mouse", "qtd": 1, "preco": 45.0}]}, {"cliente": "Bruno", "itens": [{"produto": "Monitor", "qtd": 1, "preco": 150.0}]}, {"cliente": "Ana", "itens": [{"produto": "Cadeira", "qtd": 1, "preco": 220.0}]}, {"cliente": "Carla", "itens": [{"produto": "Teclado", "qtd": 3, "preco": 120.0}]}]
